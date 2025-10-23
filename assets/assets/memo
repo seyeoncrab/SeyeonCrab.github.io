@@ -1,0 +1,36 @@
+
+              Container(
+                decoration: BoxDecoration(
+                  border: Border.all(
+                    color: Color(0xFF6327E9), // 보라색 윤곽선
+                    width: 3,
+                  ),
+                  borderRadius: BorderRadius.circular(1000),
+                ),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(1000),
+                  child: Image.asset(
+                    "assets/MusicStitch.jpg",
+                    width: 200,
+                    height: 200,
+                    fit: BoxFit.cover,
+                  ),
+
+
+              SizedBox(width: 100), // 왼쪽에서 100px 떼어주기
+              Container(
+                decoration: BoxDecoration(
+                  border: Border.all(
+                    color: Color(0xFF6327E9), // 보라색 윤곽선
+                    width: 3,
+                  ),
+                  borderRadius: BorderRadius.circular(1000),
+                ),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(1000),
+                  child: Image.asset(
+                    "assets/MusicStitch.jpg",
+                    width: 150,
+                    height: 150,
+                    fit: BoxFit.cover,
+                  ),
